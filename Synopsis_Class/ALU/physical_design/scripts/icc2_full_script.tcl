@@ -15,7 +15,7 @@ set REPORTS_DIR "reports"
 set INPUTS_DIR "../synthesis/outputs"
 set CONSTRAINTS_DIR "../constraints"
 set OUTPUTS_DIR "outputs"
-set DESIGN_NAME "aluwreg"
+set DESIGN_NAME "ALU_Top"
 
 #Mandar a llamar script de configuración de libreria
 source scripts/setup.tcl -echo
@@ -38,7 +38,7 @@ create_lib -technology $TECH_FILE -ref_libs $NDM_REFERENCE_LIBRARY $NDM_DESIGN_L
 #································································
 
 #Lee el archivo verilog resultante de la síntesis
-read_verilog ${INPUTS_DIR}/mapped_aluwreg_gf180nm.v
+read_verilog ${INPUTS_DIR}/mapped_ALU_Top_gf180nm.v
 
 
 
@@ -64,7 +64,7 @@ report_pvt
 set_msg -limit 1 CSTR-021
 
 #lee las constraints generadas durante la síntesis
-read_sdc ${CONSTRAINTS_DIR}/mapped_aluwreg_gf180nm.sdc
+read_sdc ${CONSTRAINTS_DIR}/mapped_ALU_Top_gf180nm.sdc
 
 #································································
 # ----------------------------Floorplan--------------------------                                        

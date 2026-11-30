@@ -20,13 +20,13 @@ create_track -layer Metal5 -dir X -coord 0.0 -space 0.90
 report_tracks
 
 
-#initialize_floorplan -control_type core -site_def $SITE_DEF \-core_utilization 0.1 -shape R \
-#-orientation N -side_ratio {2 1} -core_offset {400} -flip_first_row true -coincident_boundary true
+initialize_floorplan -control_type core -site_def $SITE_DEF \-core_utilization 0.8 -shape R \
+-orientation N -side_ratio {2 2} -core_offset {10} -flip_first_row true -coincident_boundary true
 
 #### Planificación del floorplan basado en el tamaño del "die" (área en micras)
-initialize_floorplan \
-    -control_type die -side_length {1200 1200} \
-    -core_offset {300.14 300.23} -site_def $SITE_DEF
+#initialize_floorplan \
+#    -control_type die -side_length {500 500} \
+#    -core_offset {50 50} -site_def $SITE_DEF
 
     #1.2mm por lado
     #Offset de 100 micras por lado
@@ -37,7 +37,7 @@ set_block_pin_constraints -self -allowed_layers {Metal2 Metal3 Metal4 Metal5}
 place_pins -self
 
 
-create_io_ring -name io_ring -corner_height 355
+create_io_ring -name io_ring -corner_height 30
 
 #### Specify the power pads related to the library cells
 set_power_io_constraints \

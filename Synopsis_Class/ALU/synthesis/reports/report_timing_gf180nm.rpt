@@ -6,7 +6,7 @@ Report : timing
         -max_paths 1
 Design : ALU_Top
 Version: X-2025.06-SP1
-Date   : Wed Nov 11 19:19:40 2026
+Date   : Wed Nov 25 17:49:39 2026
 ****************************************
 
 Operating Conditions: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80   Library: gf180mcu_fd_sc_mcu7t5v0__tt_025C_1v80
