@@ -1,0 +1,1311 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 14:53:36 2026
+****************************************
+
+Operating Conditions: gf180mcu_fd_sc_mcu7t5v0__ff_125C_3v60   Library: gf180mcu_fd_sc_mcu7t5v0__ff_125C_3v60
+Wire Load Model Mode: top
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U101/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.28      37.63 f
+  ops/U59/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.70      38.32 r
+  ops/U107/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      38.56 f
+  ops/U108/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      38.73 r
+  ops/U109/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      38.95 f
+  ops/U110/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      39.39 r
+  ops/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             0.22      39.62 f
+  ops/U157/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.66      41.28 r
+  ops/U355/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.29      41.57 f
+  ops/U357/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.42      41.99 r
+  ops/U358/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      42.27 f
+  ops/U360/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.07      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/A[5] (operations_DW01_add_61)
+                                                          0.00      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U117/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      43.54 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U114/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.52      44.07 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U112/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      44.32 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U79/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.31      44.63 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.16      44.79 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U138/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.32      45.11 r
+  ops/div_1/u_div/u_add_PartRem_0_4/CO (operations_DW01_add_61)
+                                                          0.00      45.11 r
+  ops/U83/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             0.20      45.30 f
+  ops/U55/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.55      45.85 f
+  ops/U88/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)          0.59      46.45 r
+  ops/U32/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi211_1)          0.30      46.75 f
+  ops/div_out[0] (operations)                             0.00      46.75 f
+  mux/in3[0] (mux4)                                       0.00      46.75 f
+  mux/U47/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.26      47.01 r
+  mux/U46/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.12      47.13 f
+  mux/out[0] (mux4)                                       0.00      47.13 f
+  reg1/d[0] (register)                                    0.00      47.13 f
+  reg1/U2/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.51      47.64 f
+  reg1/q_reg[0]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      47.64 f
+  data arrival time                                                 47.64
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[0]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.52      48.48
+  data required time                                                48.48
+  --------------------------------------------------------------------------
+  data required time                                                48.48
+  data arrival time                                                -47.64
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.84
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U101/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.28      37.63 f
+  ops/U59/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.70      38.32 r
+  ops/U107/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      38.56 f
+  ops/U108/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      38.73 r
+  ops/U109/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      38.95 f
+  ops/U110/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      39.39 r
+  ops/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             0.22      39.62 f
+  ops/U157/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.66      41.28 r
+  ops/U355/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.29      41.57 f
+  ops/U357/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.42      41.99 r
+  ops/U358/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      42.27 f
+  ops/U360/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.07      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/A[5] (operations_DW01_add_61)
+                                                          0.00      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U117/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      43.54 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U114/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.52      44.07 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U112/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      44.32 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U79/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.31      44.63 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.16      44.79 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U138/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.32      45.11 r
+  ops/div_1/u_div/u_add_PartRem_0_4/CO (operations_DW01_add_61)
+                                                          0.00      45.11 r
+  ops/U83/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             0.20      45.30 f
+  ops/U55/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      45.97 r
+  ops/U26/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.36      46.33 r
+  ops/div_out[1] (operations)                             0.00      46.33 r
+  mux/in3[1] (mux4)                                       0.00      46.33 r
+  mux/U26/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.15      46.48 f
+  mux/U25/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.43      46.91 r
+  mux/out[1] (mux4)                                       0.00      46.91 r
+  reg1/d[1] (register)                                    0.00      46.91 r
+  reg1/U3/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.39      47.30 r
+  reg1/q_reg[1]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      47.30 r
+  data arrival time                                                 47.30
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[1]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.39      48.61
+  data required time                                                48.61
+  --------------------------------------------------------------------------
+  data required time                                                48.61
+  data arrival time                                                -47.30
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.31
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[2]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U101/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.28      37.63 f
+  ops/U59/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.70      38.32 r
+  ops/U107/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      38.56 f
+  ops/U108/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      38.73 r
+  ops/U109/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      38.95 f
+  ops/U110/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      39.39 r
+  ops/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             0.22      39.62 f
+  ops/U157/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.66      41.28 r
+  ops/U355/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.29      41.57 f
+  ops/U357/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.42      41.99 r
+  ops/U358/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      42.27 f
+  ops/U360/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.07      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/A[5] (operations_DW01_add_61)
+                                                          0.00      43.34 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U117/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      43.54 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U114/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.52      44.07 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U112/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      44.32 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U79/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.31      44.63 r
+  ops/div_1/u_div/u_add_PartRem_0_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.16      44.79 f
+  ops/div_1/u_div/u_add_PartRem_0_4/U138/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.32      45.11 r
+  ops/div_1/u_div/u_add_PartRem_0_4/CO (operations_DW01_add_61)
+                                                          0.00      45.11 r
+  ops/U33/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.38      45.48 r
+  ops/div_out[2] (operations)                             0.00      45.48 r
+  mux/in3[2] (mux4)                                       0.00      45.48 r
+  mux/U23/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.15      45.64 f
+  mux/U22/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.43      46.07 r
+  mux/out[2] (mux4)                                       0.00      46.07 r
+  reg1/d[2] (register)                                    0.00      46.07 r
+  reg1/U4/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.39      46.45 r
+  reg1/q_reg[2]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      46.45 r
+  data arrival time                                                 46.45
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[2]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.39      48.61
+  data required time                                                48.61
+  --------------------------------------------------------------------------
+  data required time                                                48.61
+  data arrival time                                                -46.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.15
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U101/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.28      37.63 f
+  ops/U59/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.58      38.21 f
+  ops/U103/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.30      38.51 r
+  ops/U104/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.15      38.66 f
+  ops/U105/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.38      39.04 r
+  ops/U110/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.39      39.43 f
+  ops/U24/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.40      39.83 f
+  ops/div_out[3] (operations)                             0.00      39.83 f
+  mux/in3[3] (mux4)                                       0.00      39.83 f
+  mux/U20/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.34      40.17 r
+  mux/U19/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.08      40.25 f
+  mux/out[3] (mux4)                                       0.00      40.25 f
+  reg1/d[3] (register)                                    0.00      40.25 f
+  reg1/U5/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.53      40.78 f
+  reg1/q_reg[3]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      40.78 f
+  data arrival time                                                 40.78
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[3]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.52      48.48
+  data required time                                                48.48
+  --------------------------------------------------------------------------
+  data required time                                                48.48
+  data arrival time                                                -40.78
+  --------------------------------------------------------------------------
+  slack (MET)                                                        7.70
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U101/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.28      37.63 f
+  ops/U59/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.70      38.32 r
+  ops/U23/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.36      38.69 r
+  ops/div_out[4] (operations)                             0.00      38.69 r
+  mux/in3[4] (mux4)                                       0.00      38.69 r
+  mux/U17/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.15      38.84 f
+  mux/U16/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.43      39.27 r
+  mux/out[4] (mux4)                                       0.00      39.27 r
+  reg1/d[4] (register)                                    0.00      39.27 r
+  reg1/U6/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.39      39.66 r
+  reg1/q_reg[4]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      39.66 r
+  data arrival time                                                 39.66
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[4]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.39      48.61
+  data required time                                                48.61
+  --------------------------------------------------------------------------
+  data required time                                                48.61
+  data arrival time                                                -39.66
+  --------------------------------------------------------------------------
+  slack (MET)                                                        8.95
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U137/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.14      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/A[4] (operations_DW01_add_36)
+                                                          0.00      27.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U154/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      27.57 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          1.11      28.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.26      28.94 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.36      29.30 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.21      29.51 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.33      29.84 r
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.84 r
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.50      30.34 r
+  ops/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.23      30.58 f
+  ops/U119/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      30.75 r
+  ops/U120/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.22      30.97 f
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.44      31.41 r
+  ops/U130/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.32      31.73 f
+  ops/U143/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           1.38      33.11 r
+  ops/U362/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.30      33.42 f
+  ops/U364/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)          0.43      33.85 r
+  ops/U365/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)         0.28      34.13 f
+  ops/U367/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.17      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/A[3] (operations_DW01_add_70)
+                                                          0.00      35.29 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U118/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.21      35.50 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.60      36.10 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.24      36.35 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U67/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.53      36.88 r
+  ops/div_1/u_div/u_add_PartRem_1_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.17      37.04 f
+  ops/div_1/u_div/u_add_PartRem_1_4/U126/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.31      37.35 r
+  ops/div_1/u_div/u_add_PartRem_1_4/CO (operations_DW01_add_70)
+                                                          0.00      37.35 r
+  ops/U22/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.37      37.72 r
+  ops/div_out[5] (operations)                             0.00      37.72 r
+  mux/in3[5] (mux4)                                       0.00      37.72 r
+  mux/U14/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.15      37.88 f
+  mux/U13/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.43      38.31 r
+  mux/out[5] (mux4)                                       0.00      38.31 r
+  reg1/d[5] (register)                                    0.00      38.31 r
+  reg1/U7/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.39      38.69 r
+  reg1/q_reg[5]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      38.69 r
+  data arrival time                                                 38.69
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[5]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.39      48.61
+  data required time                                                48.61
+  --------------------------------------------------------------------------
+  data required time                                                48.61
+  data arrival time                                                -38.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.91
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U405/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.11      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_2/A[3] (operations_DW01_add_36)
+                                                          0.00      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U180/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.44      27.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U137/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                          0.25      27.93 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U133/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.35      28.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          0.36      28.64 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.32      28.96 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.26      29.22 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.28      29.50 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.24      29.74 f
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.74 f
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.62      30.36 f
+  ops/U114/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.30      30.65 r
+  ops/U115/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.15      30.80 f
+  ops/U116/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.38      31.18 r
+  ops/U121/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.38      31.57 f
+  ops/U29/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.40      31.96 f
+  ops/div_out[6] (operations)                             0.00      31.96 f
+  mux/in3[6] (mux4)                                       0.00      31.96 f
+  mux/U11/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.34      32.31 r
+  mux/U10/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)           0.08      32.39 f
+  mux/out[6] (mux4)                                       0.00      32.39 f
+  reg1/d[6] (register)                                    0.00      32.39 f
+  reg1/U8/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.53      32.92 f
+  reg1/q_reg[6]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      32.92 f
+  data arrival time                                                 32.92
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[6]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.52      48.48
+  data required time                                                48.48
+  --------------------------------------------------------------------------
+  data required time                                                48.48
+  data arrival time                                                -32.92
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.56
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U405/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.11      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_2/A[3] (operations_DW01_add_36)
+                                                          0.00      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U180/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.44      27.68 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U137/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                          0.25      27.93 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U133/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.35      28.28 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U153/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                          0.36      28.64 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U144/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.32      28.96 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                          0.26      29.22 f
+  ops/div_1/u_div/u_add_PartRem_2_2/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+                                                          0.28      29.50 r
+  ops/div_1/u_div/u_add_PartRem_2_2/U140/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.24      29.74 f
+  ops/div_1/u_div/u_add_PartRem_2_2/CO (operations_DW01_add_36)
+                                                          0.00      29.74 f
+  ops/U113/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.62      30.36 f
+  ops/U20/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.34      30.69 f
+  ops/div_out[7] (operations)                             0.00      30.69 f
+  mux/in3[7] (mux4)                                       0.00      30.69 f
+  mux/U8/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)            0.34      31.03 r
+  mux/U7/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)            0.08      31.12 f
+  mux/out[7] (mux4)                                       0.00      31.12 f
+  reg1/d[7] (register)                                    0.00      31.12 f
+  reg1/U9/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.53      31.64 f
+  reg1/q_reg[7]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      31.64 f
+  data arrival time                                                 31.64
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[7]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.52      48.48
+  data required time                                                48.48
+  --------------------------------------------------------------------------
+  data required time                                                48.48
+  data arrival time                                                -31.64
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.83
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U405/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.11      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_4/A[3] (operations_DW01_add_59)
+                                                          0.00      27.24 f
+  ops/div_1/u_div/u_add_PartRem_2_4/U107/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.54      27.79 r
+  ops/div_1/u_div/u_add_PartRem_2_4/U104/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.25      28.04 f
+  ops/div_1/u_div/u_add_PartRem_2_4/U89/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.53      28.57 r
+  ops/div_1/u_div/u_add_PartRem_2_4/U56/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.24      28.81 f
+  ops/div_1/u_div/u_add_PartRem_2_4/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      29.11 r
+  ops/div_1/u_div/u_add_PartRem_2_4/U117/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)
+                                                          0.21      29.32 f
+  ops/div_1/u_div/u_add_PartRem_2_4/CO (operations_DW01_add_59)
+                                                          0.00      29.32 f
+  ops/U19/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.33      29.65 f
+  ops/div_out[8] (operations)                             0.00      29.65 f
+  mux/in3[8] (mux4)                                       0.00      29.65 f
+  mux/U5/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)            0.34      29.99 r
+  mux/U4/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)            0.08      30.08 f
+  mux/out[8] (mux4)                                       0.00      30.08 f
+  reg1/d[8] (register)                                    0.00      30.08 f
+  reg1/U10/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.53      30.60 f
+  reg1/q_reg[8]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      30.60 f
+  data arrival time                                                 30.60
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[8]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.52      48.48
+  data required time                                                48.48
+  --------------------------------------------------------------------------
+  data required time                                                48.48
+  data arrival time                                                -30.60
+  --------------------------------------------------------------------------
+  slack (MET)                                                       17.88
+
+
+  Startpoint: B[4] (input port clocked by clk)
+  Endpoint: reg1/q_reg[9]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             4.00       4.00
+  input external delay                                    2.50       6.50 f
+  B[4] (in)                                               0.00       6.50 f
+  ops/B[4] (operations)                                   0.00       6.50 f
+  ops/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__inv_1)             3.75      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/B[4] (operations_DW01_add_65)
+                                                          0.00      10.25 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U103/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.95      11.19 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U102/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+                                                          0.56      11.76 r
+  ops/div_1/u_div/u_add_PartRem_5_1/U96/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                          0.46      12.22 r
+  ops/div_1/u_div/u_add_PartRem_5_1/CO (operations_DW01_add_65)
+                                                          0.00      12.22 r
+  ops/U319/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)            1.05      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/A[5] (operations_DW01_add_68)
+                                                          0.00      13.27 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U74/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.29      13.56 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U71/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      14.11 r
+  ops/div_1/u_div/u_add_PartRem_4_4/U69/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.25      14.36 f
+  ops/div_1/u_div/u_add_PartRem_4_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.51      14.87 r
+  ops/div_1/u_div/u_add_PartRem_4_4/CO (operations_DW01_add_68)
+                                                          0.00      14.87 r
+  ops/U92/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      15.20 f
+  ops/U63/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      15.86 r
+  ops/U94/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.18      16.04 f
+  ops/U98/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)            1.46      17.50 r
+  ops/U99/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)           0.31      17.81 f
+  ops/U100/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          0.83      18.64 r
+  ops/U239/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            1.16      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/A[5] (operations_DW01_add_66)
+                                                          0.00      19.80 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U81/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                          0.30      20.09 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U78/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.55      20.64 r
+  ops/div_1/u_div/u_add_PartRem_3_4/U76/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                          0.30      20.95 f
+  ops/div_1/u_div/u_add_PartRem_3_4/U3/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                          0.56      21.51 r
+  ops/div_1/u_div/u_add_PartRem_3_4/CO (operations_DW01_add_66)
+                                                          0.00      21.51 r
+  ops/U90/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)          0.33      21.84 f
+  ops/U91/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)             0.66      22.50 r
+  ops/U123/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)         0.18      22.68 f
+  ops/U127/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)           2.06      24.74 r
+  ops/U128/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)          0.28      25.02 f
+  ops/U129/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)          1.12      26.14 r
+  ops/U18/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)             0.45      26.59 r
+  ops/div_out[9] (operations)                             0.00      26.59 r
+  mux/in3[9] (mux4)                                       0.00      26.59 r
+  mux/U2/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi22_1)            0.15      26.75 f
+  mux/U1/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)            0.43      27.18 r
+  mux/out[9] (mux4)                                       0.00      27.18 r
+  reg1/d[9] (register)                                    0.00      27.18 r
+  reg1/U11/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_1)            0.39      27.56 r
+  reg1/q_reg[9]/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)     0.00      27.56 r
+  data arrival time                                                 27.56
+
+  clock clk (rise edge)                                  50.00      50.00
+  clock network delay (ideal)                             4.00      54.00
+  clock uncertainty                                      -5.00      49.00
+  reg1/q_reg[9]/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                          0.00      49.00 r
+  library setup time                                     -0.39      48.61
+  data required time                                                48.61
+  --------------------------------------------------------------------------
+  data required time                                                48.61
+  data arrival time                                                -27.56
+  --------------------------------------------------------------------------
+  slack (MET)                                                       21.04
+
+
+1

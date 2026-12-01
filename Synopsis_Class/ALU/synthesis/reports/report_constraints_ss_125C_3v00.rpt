@@ -1,0 +1,29 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 14:55:40 2026
+****************************************
+
+
+   max_delay/setup ('clk' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   reg1/q_reg[0]/D             48.47          56.06 r        -7.59  (VIOLATED)
+   reg1/q_reg[2]/D             48.50          55.92 r        -7.41  (VIOLATED)
+   reg1/q_reg[1]/D             48.50          55.87 r        -7.37  (VIOLATED)
+
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   ALU_Top                      0.00           1.45          -1.45  (VIOLATED)
+
+
+1

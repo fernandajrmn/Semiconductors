@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 14:55:39 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00 (File: /srv/shared_directory/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.db)
+
+Number of ports:                         2626
+Number of nets:                          5977
+Number of cells:                         4239
+Number of combinational cells:           4180
+Number of sequential cells:                16
+Number of macros/black boxes:               0
+Number of buf/inv:                        849
+Number of references:                       3
+
+Combinational area:              76006.603859
+Buf/Inv area:                    11030.879885
+Noncombinational area:            1194.188843
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 77200.792702
+Total area:                 undefined
+1

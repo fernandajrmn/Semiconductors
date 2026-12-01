@@ -1,0 +1,19 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 14:56:55 2026
+****************************************
+
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   ALU_Top                      0.00           0.16          -0.16  (VIOLATED)
+
+
+1

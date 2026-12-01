@@ -1,0 +1,57 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 14:56:56 2026
+****************************************
+
+
+Library(s) Used:
+
+    gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30 (File: /srv/shared_directory/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.db)
+
+
+Operating Conditions: gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30   Library: gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 3.3  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1uW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 771.3418 uW   (57%)
+  Net Switching Power  = 589.1865 uW   (43%)
+                         ---------
+Total Dynamic Power    =   1.3605 mW  (100%)
+
+Cell Leakage Power     = 170.5909 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.1406            0.0000            0.0000            0.1406  (  10.33%)  i
+register       5.1463e-03        4.7961e-03        3.2151e-03        9.9456e-03  (   0.73%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.6256            0.5844            0.1673            1.2102  (  88.94%)
+--------------------------------------------------------------------------------------------------
+Total              0.7713 mW         0.5892 mW         0.1705 uW         1.3607 mW
+1
