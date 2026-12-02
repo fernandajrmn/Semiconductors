@@ -9,7 +9,7 @@ set PDK "gf180nm"
 # ff_125C_3v60
 # ss_125C_3v00
 # tt_025C_3v30
-set CORNER "tt_025C_3v30"
+set CORNER "ss_125C_3v00"
 
 set_app_var search_path "$search_path . ../rtl /srv/shared_directory/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/db"
 
@@ -33,7 +33,7 @@ link
 #================================================================
 
 # Periodo solicitado inicialmente: 50 ns
-set clk_val 50
+set clk_val 60
 
 create_clock -period $clk_val [get_ports clk]
 
@@ -89,14 +89,13 @@ file mkdir reports
 file mkdir outputs
 
 report_clock \
-    > reports/report_clock_${CORNER}.rpt
+    > reports/report_clock_${CORNER}_${clk_val}ns.rpt
 
 report_clock -skew \
-    >> reports/report_clock_${CORNER}.rpt
+    >> reports/report_clock_${CORNER}_${clk_val}ns.rpt
 
 report_port -verbose \
-    > reports/report_port_${CORNER}.rpt
-
+    > reports/report_port_${CORNER}_${clk_val}ns.rpt
 check_timing
 check_design
 
@@ -115,37 +114,35 @@ optimize_netlist -area
 #================================================================
 
 report_area \
-    > reports/report_area_${CORNER}.rpt
+    > reports/report_area_${CORNER}_${clk_val}ns.rpt
 
 report_qor \
-    > reports/report_qor_${CORNER}.rpt
+    > reports/report_qor_${CORNER}_${clk_val}ns.rpt
 
 report_constraint -all_violators \
-    > reports/report_constraints_${CORNER}.rpt
+    > reports/report_constraints_${CORNER}_${clk_val}ns.rpt
 
 report_timing -max_paths 10 \
-    > reports/report_timing_${CORNER}.rpt
+    > reports/report_timing_${CORNER}_${clk_val}ns.rpt
 
 report_power \
-    > reports/report_power_${CORNER}.rpt
-
+    > reports/report_power_${CORNER}_${clk_val}ns.rpt
 
 #================================================================
 #                       Guardar diseño
 #================================================================
 
 write_file -format verilog -hier \
-    -out outputs/mapped_${DESIGN}_${CORNER}.v
+    -out outputs/mapped_${DESIGN}_${CORNER}_${clk_val}ns.v
 
 write_file -format ddc -hier \
-    -out outputs/mapped_${DESIGN}_${CORNER}.ddc
+    -out outputs/mapped_${DESIGN}_${CORNER}_${clk_val}ns.ddc
 
 write_sdf -version 2.1 \
-    ../constraints/mapped_${DESIGN}_${CORNER}.sdf
+    ../constraints/mapped_${DESIGN}_${CORNER}_${clk_val}ns.sdf
 
 write_sdc -version 2.2 \
-    ../constraints/mapped_${DESIGN}_${CORNER}.sdc
-
+    ../constraints/mapped_${DESIGN}_${CORNER}_${clk_val}ns.sdc
 
 check_design
 

@@ -1,0 +1,83 @@
+ 
+****************************************
+Report : qor
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 15:11:52 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              80.00
+  Critical Path Length:         50.97
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:     60.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         43
+  Hierarchical Port Count:       2573
+  Leaf Cell Count:               4064
+  Buf/Inv Cell Count:             777
+  Buf Cell Count:                 112
+  Inv Cell Count:                 665
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      4048
+  Sequential Cell Count:           16
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    71398.879089
+  Noncombinational Area:  1194.188843
+  Buf/Inv Area:           9860.838299
+  Total Buffer Area:          2037.15
+  Total Inverter Area:        7823.69
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             72593.067932
+  Design Area:           72593.067932
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          4102
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: hostname1
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.00
+  Mapping Optimization:                0.00
+  -----------------------------------------
+  Overall Compile Time:                5.62
+  Overall Compile Wall Clock Time:     5.85
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

@@ -1,0 +1,61 @@
+Module: DW_div_uns_a_width16_b_width16, Ports: 65, Input: 32, Output: 33, Inout: 0
+Module: DW_div_uns_a_width16_b_width16, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+  Allocating blocks in 'DW_div_uns_a_width16_b_width16'
+Module: DW01_MUX, Ports: 4, Input: 3, Output: 1, Inout: 0
+Module: DW01_MUX, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_mmux_width2, Ports: 7, Input: 5, Output: 2, Inout: 0
+Module: DW01_mmux_width2, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_mmux_width3, Ports: 10, Input: 7, Output: 3, Inout: 0
+Module: DW01_mmux_width3, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_mmux_width4, Ports: 13, Input: 9, Output: 4, Inout: 0
+Module: DW01_mmux_width4, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW01_mmux_width5, Ports: 16, Input: 11, Output: 5, Inout: 0
+Module: DW01_mmux_width5, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Module: DW_div_a_width16_b_width16_tc_mode0_rem_mode1, Ports: 65, Input: 32, Output: 33, Inout: 0
+Module: DW_div_a_width16_b_width16_tc_mode0_rem_mode1, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Updating graph... (UID-83)
+ 
+****************************************
+Report : clocks
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 15:11:08 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+clk             60.00   {0 30}                        {clk}
+--------------------------------------------------------------------------------
+1
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : clock_skew
+Design : ALU_Top
+Version: X-2025.06-SP1
+Date   : Tue Dec  1 15:11:08 2026
+****************************************
+
+                 Rise      Fall  Min Rise  Min fall        Uncertainty
+Object          Delay     Delay     Delay     Delay     Plus      Minus
+--------------------------------------------------------------------------------
+clk              1.80      1.80         -         -         -      6.00
+
+                 Max Source Latency                  Min Source Latency
+            Early    Early    Late    Late      Early    Early    Late    Late
+Object      Rise     Fall     Rise    Fall      Rise     Fall     Rise    Fall
+--------------------------------------------------------------------------------
+clk         3.00     3.00     3.00    3.00         -        -        -       -
+
+                 Max Transition      Min Transition
+Object           Rise      Fall      Rise      Fall
+-------------------------------------------------------
+clk              6.00      6.00         -         -
+1
