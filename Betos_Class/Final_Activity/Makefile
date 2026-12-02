@@ -1,42 +1,33 @@
-# ===============================================
-# Makefile generico - Synopsys VCS + Verdi
-# Packages -> Interfaces -> Modulos/Testbenches
-# ===============================================
+# ============================
+# Makefile - Synopsys
+# ============================
 
-TOP       ?= ram_tb
-FILES     ?= $(wildcard *.sv)
-FSDB      ?= inter.fsdb
-RC        ?= signals.rc
-TIMESCALE ?= 1ns/1ps
+TOP   ?= tb_interrupt_controller
 
-# Detecta el contenido por la declaracion (no depende del nombre del archivo).
-# Para dependencias entre varios packages, se puede indicar PACKAGES en orden manual.
-PACKAGES   ?= $(shell grep -lE '^[[:space:]]*package[[:space:]]' $(FILES) 2>/dev/null)
-INTERFACES ?= $(shell grep -lE '^[[:space:]]*interface[[:space:]]' $(filter-out $(PACKAGES),$(FILES)) 2>/dev/null)
-OTHERS      = $(filter-out $(PACKAGES) $(INTERFACES),$(FILES))
-ORDERED     = $(PACKAGES) $(INTERFACES) $(OTHERS)
+FILES ?= irq_pkg.sv \
+         interrupt_if.sv \
+         sync_fifo.sv \
+         interrupt_controller.sv \
+         tb_interrupt_controller.sv
 
-.PHONY: order syntax compile run verdi clean
+FSDB  ?= inter.fsdb
+RC    ?= signals.rc
 
-# Revisar el orden de compilacion
-order:
-	@echo "Packages:   $(PACKAGES)"
-	@echo "Interfaces: $(INTERFACES)"
-	@echo "Restantes:  $(OTHERS)"
+.PHONY: syntax compile run verdi clean
 
-# Verificar sintaxis: aplica el mismo timescale a archivos sin directiva explicita
+# Verificar sintaxis
 syntax:
-	vlogan -full64 -sverilog -kdb -timescale=$(TIMESCALE) $(ORDERED)
+	vlogan -full64 -sverilog -kdb -timescale=1ns/1ps $(FILES)
 
-# Compilar con acceso a debug y cambios de memoria (para FSDB de arreglos)
+# Compilar
 compile: syntax
-	vcs -full64 -sverilog -debug_access+all +memcbk -kdb -top $(TOP) -o simv
+	vcs -full64 -sverilog -debug_access+all -kdb +memcbk -top $(TOP) -o simv
 
-# Simular: el testbench debe generar el archivo FSDB
+# Verificacion funcional
 run: compile
 	./simv
 
-# Abrir Verdi; si ya existe signals.rc, recupera esa configuracion
+# Abrir Verdi
 verdi: run
 	@if [ -f "$(RC)" ]; then \
 		verdi -dbdir simv.daidir -ssf $(FSDB) -sswr $(RC) & \
@@ -44,6 +35,6 @@ verdi: run
 		verdi -dbdir simv.daidir -ssf $(FSDB) & \
 	fi
 
-# No borra signals.rc ni los archivos fuente
+# Limpiar
 clean:
 	rm -rf simv simv.daidir csrc AN.DB ucli.key $(FSDB)
